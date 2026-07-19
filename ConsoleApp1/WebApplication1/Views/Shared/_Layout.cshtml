@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="~/WebApplication1.styles.css" asp-append-version="true"/>
 </head>
 <body>
+<<<<<<< Updated upstream
 <header>
     <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
         <div class="container-fluid">
@@ -27,6 +28,30 @@
                         <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
                     </li>
                 </ul>
+=======
+    <nav id="sidebar" class="bg-dark d-flex flex-column p-3">
+        <a href="#home" class="navbar-brand text-white mb-3">My Portfolio</a>
+        <ul class="nav nav-pills flex-column mb-auto"><li class="nav-item">
+                <a href=https://localhost:7225/home class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href=https://localhost:7225/home/About class="nav-link">About Me</a>
+            </li>
+            <li class="nav-item">
+                <a href=https://localhost:7225/home/Skills class="nav-link">Skills</a>
+            </li>
+            <li class="nav-item"><a href=https://localhost:7225/home/Projects class="nav-link">Projects</a></li>
+            <li class="nav-item"><a href=https://localhost:7225/home/Contact class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div id="content">
+        <nav class="navbar navbar-light bg-white border-bottom d-md-none">
+            <div class="container-fluid">
+                <button class="btn btn-outline-dark" type="button" id="sidebarToggle">
+                    &#9776;
+                </button><span class="navbar-brand mb-0 h1">My Portfolio</span>
+>>>>>>> Stashed changes
             </div>
         </div>
     </nav>
